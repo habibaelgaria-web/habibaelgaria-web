@@ -1,19 +1,22 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&pause=1100&color=F472B6&center=true&vCenter=true&width=680&lines=Product+Discovery+%E2%80%A2+Growth+Analytics;Turning+user+needs+into+useful+products;Data-informed+execution+%E2%80%A2+Cairo%2C+Egypt" alt="Product discovery, growth analytics, and data-informed execution" />
-
-<h1>Habiba Elgaria</h1>
-<strong>Aspiring Product Manager</strong><br />
-Product Discovery · Growth Analytics · Data-informed Execution
-<br /><br />
-<img src="assets/profile-portrait.svg" width="190" alt="Habiba Elgaria's GitHub profile picture" />
-<br /><br />
-<a href="https://linkedin.com/in/habibaelgaria"><img src="https://img.shields.io/badge/LinkedIn-Connect-ec4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/habibaelgaria-web"><img src="https://img.shields.io/badge/GitHub-Explore-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
-
-🌸 Cairo, Egypt &nbsp;·&nbsp; Business Information Systems, Modern Academy
-
-</div>
+<table width="100%">
+  <tr>
+    <td valign="top" width="70%">
+      <h1>Habiba Elgaria</h1>
+      <p><strong>Aspiring Product Manager · Growth Analytics · Data-informed Execution</strong></p>
+      <p>I connect user needs, business goals, and technology to shape useful products.</p>
+      <p>Cairo, Egypt · Business Information Systems, Modern Academy</p>
+      <p>
+        <a href="https://www.linkedin.com/in/habibaelgaria"><img src="https://img.shields.io/badge/LinkedIn-Connect-ec4899?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="mailto:habiba.elgaria@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-Contact-7c3aed?style=flat-square&logo=gmail&logoColor=white" alt="Email Me" /></a>
+        <a href="https://wa.me/201001213398"><img src="https://img.shields.io/badge/WhatsApp-Message-6d28d9?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+        <a href="https://github.com/habibaelgaria-web"><img src="https://img.shields.io/badge/GitHub-Profile-312e81?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td align="right" valign="top" width="30%">
+      <img src="assets/profile-portrait.svg" width="100%" alt="Habiba Elgaria's GitHub profile picture" />
+    </td>
+  </tr>
+</table>
 
 ---
 
