@@ -6,7 +6,7 @@
 <strong>Aspiring Product Manager</strong><br />
 Product Discovery · Growth Analytics · Data-informed Execution
 <br /><br />
-<img src="https://avatars.githubusercontent.com/u/224387861?v=4" width="150" alt="Habiba Elgaria's GitHub profile picture" />
+<img src="assets/profile-portrait.svg" width="190" alt="Habiba Elgaria's GitHub profile picture" />
 <br /><br />
 <a href="https://linkedin.com/in/habibaelgaria"><img src="https://img.shields.io/badge/LinkedIn-Connect-ec4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/habibaelgaria-web"><img src="https://img.shields.io/badge/GitHub-Explore-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
